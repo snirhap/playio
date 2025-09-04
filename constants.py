@@ -11,5 +11,5 @@ PLACEMENT_RETRIES = 100
 TIMESTAMP = datetime.now().strftime("%Y%m%d_%H%M%S")
 OUTPUT_FOLDER = f"outputs/{TIMESTAMP}"
 OUTPUT_JSON = f"{OUTPUT_FOLDER}/world.json"
-DEFAULT_VISUAL_FILE = f"{OUTPUT_FOLDER}/world.png"
 LOG_FILE = f"{OUTPUT_FOLDER}/world.log"
+DEFAULT_VISUAL_FILENAME = "world.png"

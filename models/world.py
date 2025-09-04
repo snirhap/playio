@@ -143,7 +143,7 @@ class World:
 
         return fig
 
-    def save_visualization(self, fig, filename: str = c.DEFAULT_VISUAL_FILE):
+    def save_visualization(self, fig, filename: str = c.DEFAULT_VISUAL_FILENAME):
         # save as image
         os.makedirs(c.OUTPUT_FOLDER, exist_ok=True)
         fig.savefig(f'{c.OUTPUT_FOLDER}/{filename}', dpi=300)
