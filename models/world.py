@@ -15,9 +15,8 @@ class World:
     def is_config_valid(self):
         items = self.config.get("items")
 
-        # "name", "size" and "count_per_cell" keys exist
         if not items or not isinstance(items, list):
-            return False
+            raise ValueError('config items are missing')
         
         # check every element is valid (right data type)
         item_names = []
@@ -26,45 +25,47 @@ class World:
         for item_type in items:
             # all required keys exist
             if not required_keys.issubset(item_type):
-                logger.error("[Config validation] required keys are missing")
-                return False
+                raise ValueError(f"required keys missing in {item_type}")
 
             # size is a list containing 2 numerics
             item_size = item_type["size"]
             if not (isinstance(item_size, list) and len(item_size) == 2 and all(isinstance(x, (int, float)) for x in item_size)):
-                logger.error(f"[Config validation] invalid item size for {item_type["name"]}")
-                return False
+                raise ValueError(f"invalid item size for {item_type["name"]}")
             
             # size can potentially fit each region
             if any(val > c.REGION_SIZE for val in item_size):
-                logger.error(f"[Config validation] item size exceeds region size for item {item_type["name"]}")
-                return False
+                raise ValueError(f"item size exceeds region size for item {item_type["name"]}")
 
             # count_per_cell is an integer
             if not isinstance(item_type["count_per_cell"], int):
-                logger.error(f"[Config validation] 'count_per_cell' must be an integer for item {item_type["name"]}")
-                return False
-            
+                raise ValueError(f"'count_per_cell' must be an integer for item {item_type["name"]}")
+    
             item_names.append(item_type["name"])
         
         # no duplicate item names
         if len(item_names) != len(set(item_names)):
-            logger.error(f"[Config validation] duplicate item names detected")
-            return False
+            raise ValueError(f"duplicate item names detected")
 
-        logger.info('[Config validation] config is valid.')
+        logger.info('config is valid')
         return True
 
     def create_map(self, fill_map: bool = True):
-        if self.is_config_valid():
-            self.map = [
-                [Region(i, j) for j in range(c.WORLD_WIDTH // c.REGION_SIZE)] for i in range(c.WORLD_HEIGHT // c.REGION_SIZE)
-            ]
-            logger.info('World map has been created')
-        else:
-            raise RuntimeError("Invalid Config")
+        try:
+            if self.is_config_valid():
+                self.map = [
+                    [Region(i, j) for j in range(c.WORLD_WIDTH // c.REGION_SIZE)] for i in range(c.WORLD_HEIGHT // c.REGION_SIZE)
+                ]
+                logger.info('World map has been created')
+        except Exception as err:
+            logger.error(f'Invalid Config: {err}')
+            raise
         
-        self.fill_map() if fill_map else None
+        try:
+            self.fill_map() if fill_map else None
+        except RuntimeError as run_err:
+            logger.error(f"Error while filling the map: {run_err}")
+            raise
+
         logger.info('World map has been filled with items')
 
         return self.map

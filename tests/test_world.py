@@ -27,28 +27,33 @@ def test_fill_map(world):
 
 def test_invalid_config_missing_items():
     config = {}
-    world = World(config)
-    assert world.is_config_valid() is False
+    with pytest.raises(ValueError, match='config items are missing'):
+        world = World(config)
+        world.is_config_valid()
 
 def test_invalid_config_wrong_type():
     config = {"items": "not a list"}
-    world = World(config)
-    assert world.is_config_valid() is False
+    with pytest.raises(ValueError, match='config items are missing'):
+        world = World(config)
+        world.is_config_valid()
 
 def test_invalid_item_size_type():
     config = {"items": [{"name": "rock", "size": "wrong", "count_per_cell": 1}]}
-    world = World(config)
-    assert world.is_config_valid() is False
+    with pytest.raises(ValueError, match="invalid item size"):
+        world = World(config)
+        world.is_config_valid()
 
 def test_invalid_item_count_type():
     config = {"items": [{"name": "rock", "size": [2, 1], "count_per_cell": "one"}]}
-    world = World(config)
-    assert world.is_config_valid() is False
+    with pytest.raises(ValueError, match="'count_per_cell' must be an integer for item"):
+        world = World(config)
+        world.is_config_valid()
 
 def test_exceed_sizes():
-    config = {"items": [{"name": "rock", "size": [200, 100], "count_per_cell": "one"}]}
-    world = World(config)
-    assert world.is_config_valid() is False
+    config = {"items": [{"name": "rock", "size": [200, 100], "count_per_cell": 3}]}
+    with pytest.raises(ValueError, match="item size exceeds region size"):
+        world = World(config)
+        world.is_config_valid()
 
 def test_duplicate_item_names():
     config = {
@@ -57,8 +62,10 @@ def test_duplicate_item_names():
             {"name": "rock", "size": [1, 1], "count_per_cell": 2}
         ]
     }
-    world = World(config)
-    assert world.is_config_valid() is False
+    with pytest.raises(ValueError, match="duplicate item names detected"):
+        world = World(config)
+        world.is_config_valid()
+
 
 def test_convert_to_dict(world):
     world.create_map()
