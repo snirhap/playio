@@ -79,7 +79,7 @@ class World:
                 for item_type in self.config["items"]:
                     # add 'count_per_cell' for that item type
                     for _ in range(item_type["count_per_cell"]):
-                        for retry in range(c.PLACEMENT_RETRIES):
+                        for retry in range(1, c.PLACEMENT_RETRIES + 1):
                             new_item = region.create_item(item_type["name"], item_type["size"])
                             placed_succeed = region.place_item(new_item)
                             if placed_succeed:

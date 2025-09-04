@@ -1,3 +1,5 @@
+from datetime import datetime
+
 WIDTH_INDEX = 0
 HEIGHT_INDEX = 1
 WORLD_WIDTH = 100
@@ -6,7 +8,8 @@ REGION_SIZE = 10
 NUM_REGIONS = WORLD_WIDTH // REGION_SIZE
 CELL_SIZE = 10
 PLACEMENT_RETRIES = 100
-OUTPUT_FOLDER = "outputs"
+TIMESTAMP = datetime.now().strftime("%Y%m%d_%H%M%S")
+OUTPUT_FOLDER = f"outputs/{TIMESTAMP}"
 OUTPUT_JSON = f"{OUTPUT_FOLDER}/world.json"
 DEFAULT_VISUAL_FILE = f"{OUTPUT_FOLDER}/world.png"
 LOG_FILE = f"{OUTPUT_FOLDER}/world.log"
