@@ -1,0 +1,1205 @@
+[INFO] 2025-09-04 10:52:56 - [Config validation] config is valid.
+[INFO] 2025-09-04 10:52:56 - World map has been created
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] item crate placed in (8.05, 2.62) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] item crate placed in (2.18, 7.7) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] item barrel placed in (4.24, 4.72) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] item barrel placed in (6.67, 5.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] item barrel placed in (4.67, 2.79) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 0)] item rock placed in (1.89, 4.23) (retry 5/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] item crate placed in (6.63, 11.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] item crate placed in (3.87, 18.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] item barrel placed in (7.63, 14.95) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] item barrel placed in (4.09, 17.35) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] item barrel placed in (1.62, 18.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 1)] item rock placed in (2.3, 14.91) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] item crate placed in (0.0, 20.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] item crate placed in (7.09, 26.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] item barrel placed in (4.97, 26.82) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] item barrel placed in (4.02, 25.69) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] item barrel placed in (3.02, 20.5) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 2)] item rock placed in (6.54, 23.96) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] item crate placed in (5.47, 36.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] item crate placed in (7.83, 35.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] item barrel placed in (2.22, 38.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] item barrel placed in (2.17, 35.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] item barrel placed in (2.73, 37.83) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 3)] item rock placed in (2.85, 31.87) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] item crate placed in (6.88, 46.88) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] item crate placed in (3.67, 42.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] item barrel placed in (1.36, 43.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] item barrel placed in (0.74, 41.84) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] item barrel placed in (7.95, 48.62) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 4)] item rock placed in (4.77, 40.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] item crate placed in (6.0, 58.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] item crate placed in (2.93, 53.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] item barrel placed in (7.63, 50.35) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] item barrel placed in (0.79, 50.48) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] item barrel placed in (6.35, 52.1) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 5)] item rock placed in (7.29, 55.73) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] item crate placed in (3.79, 64.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] item crate placed in (8.13, 61.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] item barrel placed in (2.46, 67.54) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] item barrel placed in (8.92, 60.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] item barrel placed in (2.89, 66.11) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 6)] item rock placed in (0.36, 65.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] item crate placed in (7.93, 77.88) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] item crate placed in (1.49, 73.01) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] item barrel placed in (4.03, 70.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] item barrel placed in (0.14, 74.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] item barrel placed in (4.49, 72.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 7)] item rock placed in (6.31, 72.43) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] item crate placed in (1.37, 84.51) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] item crate placed in (3.83, 87.31) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] item barrel placed in (5.36, 80.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] item barrel placed in (0.87, 82.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] item barrel placed in (8.69, 87.18) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 8)] item rock placed in (7.53, 82.43) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] item crate placed in (3.43, 98.5) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] item crate placed in (4.99, 91.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] item barrel placed in (3.23, 91.14) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] item barrel placed in (0.27, 94.83) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] item barrel placed in (5.89, 98.4) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (0, 9)] item rock placed in (4.89, 94.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] item crate placed in (15.22, 7.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] item crate placed in (17.82, 1.53) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] item barrel placed in (15.77, 5.39) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] item barrel placed in (12.15, 3.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] item barrel placed in (12.32, 5.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 0)] item rock placed in (12.53, 8.13) (retry 3/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] item crate placed in (13.27, 11.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] item crate placed in (12.49, 18.9) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] item barrel placed in (12.3, 10.16) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] item barrel placed in (18.46, 13.74) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] item barrel placed in (16.5, 18.54) (retry 2/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 1)] item rock placed in (11.01, 13.1) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] item crate placed in (18.24, 20.09) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] item crate placed in (17.63, 25.88) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] item barrel placed in (17.24, 22.62) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] item barrel placed in (17.18, 26.95) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] item barrel placed in (15.76, 23.8) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 2)] item rock placed in (12.34, 26.13) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] item crate placed in (10.79, 32.48) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] item crate placed in (11.02, 37.79) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] item barrel placed in (11.07, 34.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] item barrel placed in (13.75, 33.01) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] item barrel placed in (14.37, 36.88) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 3)] item rock placed in (16.3, 35.6) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] item crate placed in (11.74, 42.84) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] item crate placed in (18.41, 48.73) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] item barrel placed in (13.18, 41.74) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] item barrel placed in (10.23, 40.46) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] item barrel placed in (12.89, 48.13) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 4)] item rock placed in (16.48, 46.28) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] item crate placed in (12.39, 51.28) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] item crate placed in (10.92, 53.88) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] item barrel placed in (17.09, 58.64) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] item barrel placed in (17.86, 52.91) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] item barrel placed in (17.96, 50.21) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 5)] item rock placed in (17.34, 56.06) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] item crate placed in (17.79, 61.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] item crate placed in (14.6, 67.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] item barrel placed in (10.2, 67.83) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] item barrel placed in (18.36, 68.51) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] item barrel placed in (14.99, 63.88) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 6)] item rock placed in (16.15, 64.67) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] item crate placed in (15.93, 73.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] item crate placed in (16.4, 78.26) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] item barrel placed in (15.16, 77.51) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] item barrel placed in (16.27, 76.14) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] item barrel placed in (17.88, 74.87) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 7)] item rock placed in (12.71, 72.64) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] item crate placed in (17.92, 82.96) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] item crate placed in (11.43, 86.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] item barrel placed in (17.57, 86.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] item barrel placed in (13.75, 84.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] item barrel placed in (18.66, 80.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 8)] item rock placed in (13.99, 86.34) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] item crate placed in (16.28, 96.62) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] item crate placed in (13.51, 93.01) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] item barrel placed in (15.77, 93.1) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] item barrel placed in (10.25, 93.06) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] item barrel placed in (10.26, 90.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (1, 9)] item rock placed in (14.0, 91.28) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] item crate placed in (22.64, 8.65) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] item crate placed in (20.34, 7.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] item barrel placed in (25.07, 4.43) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] item barrel placed in (23.52, 3.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] item barrel placed in (22.57, 6.2) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 0)] item rock placed in (26.13, 0.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] item crate placed in (26.56, 13.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] item crate placed in (20.64, 16.7) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] item barrel placed in (28.55, 12.29) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] item barrel placed in (27.57, 16.83) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] item barrel placed in (21.45, 13.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 1)] item rock placed in (26.46, 11.45) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] item crate placed in (25.0, 25.46) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] item crate placed in (25.88, 20.82) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] item barrel placed in (21.39, 26.8) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] item barrel placed in (27.92, 25.42) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] item barrel placed in (20.77, 20.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 2)] item rock placed in (27.34, 26.52) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] item crate placed in (24.27, 32.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] item crate placed in (27.31, 36.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] item barrel placed in (22.41, 32.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] item barrel placed in (27.59, 38.31) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] item barrel placed in (23.57, 34.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 3)] item rock placed in (25.14, 30.52) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] item crate placed in (20.08, 48.35) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] item crate placed in (20.09, 44.33) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] item barrel placed in (23.88, 43.53) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] item barrel placed in (26.33, 47.0) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] item barrel placed in (26.3, 45.55) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 4)] item rock placed in (21.57, 46.14) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] item crate placed in (22.22, 53.34) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] item crate placed in (20.05, 58.56) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] item barrel placed in (24.4, 51.49) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] item barrel placed in (28.96, 57.94) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] item barrel placed in (21.61, 55.66) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 5)] item rock placed in (24.6, 57.76) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] item crate placed in (22.88, 68.6) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] item crate placed in (24.8, 68.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] item barrel placed in (24.03, 65.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] item barrel placed in (21.35, 65.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] item barrel placed in (20.62, 67.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 6)] item rock placed in (26.99, 65.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] item crate placed in (20.27, 77.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] item crate placed in (27.01, 70.62) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] item barrel placed in (23.36, 71.43) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] item barrel placed in (21.07, 72.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] item barrel placed in (28.66, 74.46) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 7)] item rock placed in (26.13, 72.7) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] item crate placed in (24.37, 87.53) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] item crate placed in (26.28, 82.39) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] item barrel placed in (21.05, 83.09) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] item barrel placed in (24.62, 85.11) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] item barrel placed in (27.09, 80.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 8)] item rock placed in (27.58, 84.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] item crate placed in (22.4, 95.66) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] item crate placed in (28.09, 92.11) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] item barrel placed in (27.1, 95.03) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] item barrel placed in (26.53, 98.8) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] item barrel placed in (26.53, 96.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (2, 9)] item rock placed in (25.41, 92.01) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] item crate placed in (36.09, 5.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] item crate placed in (33.86, 0.27) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] item barrel placed in (33.19, 3.75) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] item barrel placed in (38.71, 0.79) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] item barrel placed in (33.04, 7.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 0)] item rock placed in (36.76, 7.8) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] item crate placed in (30.03, 11.53) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] item crate placed in (34.99, 15.67) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] item barrel placed in (37.07, 12.53) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] item barrel placed in (35.25, 12.55) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] item barrel placed in (37.21, 16.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 1)] item rock placed in (31.78, 18.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] item crate placed in (34.12, 20.66) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] item crate placed in (36.78, 24.9) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] item barrel placed in (38.47, 23.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] item barrel placed in (35.16, 22.03) (retry 2/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] item barrel placed in (38.4, 21.93) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 2)] item rock placed in (30.16, 25.82) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] item crate placed in (34.89, 33.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] item crate placed in (32.5, 34.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] item barrel placed in (37.67, 34.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] item barrel placed in (38.78, 36.11) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] item barrel placed in (35.7, 30.53) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 3)] item rock placed in (33.5, 38.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] item crate placed in (34.47, 40.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] item crate placed in (37.88, 42.88) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] item barrel placed in (33.4, 45.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] item barrel placed in (35.3, 46.27) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] item barrel placed in (32.31, 47.96) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 4)] item rock placed in (35.76, 43.0) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] item crate placed in (38.13, 57.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] item crate placed in (30.34, 52.27) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] item barrel placed in (36.12, 52.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] item barrel placed in (36.33, 58.27) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] item barrel placed in (38.15, 54.76) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 5)] item rock placed in (33.3, 54.03) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] item crate placed in (36.23, 61.07) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] item crate placed in (34.65, 62.5) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] item barrel placed in (30.09, 61.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] item barrel placed in (37.2, 62.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] item barrel placed in (35.58, 66.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 6)] item rock placed in (30.74, 65.67) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] item crate placed in (30.08, 71.97) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] item crate placed in (37.8, 76.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] item barrel placed in (33.87, 73.07) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] item barrel placed in (33.38, 78.64) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] item barrel placed in (30.2, 76.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 7)] item rock placed in (32.65, 71.51) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] item crate placed in (31.85, 83.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] item crate placed in (30.05, 82.14) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] item barrel placed in (38.17, 83.95) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] item barrel placed in (38.61, 86.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] item barrel placed in (30.51, 87.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 8)] item rock placed in (30.42, 84.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] item crate placed in (31.73, 95.21) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] item crate placed in (37.87, 98.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] item barrel placed in (30.31, 92.31) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] item barrel placed in (33.99, 91.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] item barrel placed in (38.85, 91.38) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (3, 9)] item rock placed in (35.42, 93.44) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] item crate placed in (40.33, 5.57) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] item crate placed in (46.41, 2.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] item barrel placed in (46.76, 7.21) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] item barrel placed in (40.76, 0.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] item barrel placed in (47.9, 6.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 0)] item rock placed in (41.2, 3.96) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] item crate placed in (45.55, 12.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] item crate placed in (40.1, 14.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] item barrel placed in (44.42, 16.89) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] item barrel placed in (44.71, 10.7) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] item barrel placed in (40.66, 16.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 1)] item rock placed in (40.22, 11.84) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] item crate placed in (46.1, 23.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] item crate placed in (41.15, 23.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] item barrel placed in (41.65, 26.64) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] item barrel placed in (45.9, 25.25) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] item barrel placed in (46.79, 22.73) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 2)] item rock placed in (46.26, 28.72) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] item crate placed in (46.46, 37.6) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] item crate placed in (45.76, 30.21) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] item barrel placed in (41.15, 30.06) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] item barrel placed in (46.54, 32.42) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] item barrel placed in (45.22, 32.28) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 3)] item rock placed in (41.84, 33.65) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] item crate placed in (45.31, 45.74) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] item crate placed in (42.77, 48.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] item barrel placed in (43.94, 41.42) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] item barrel placed in (41.24, 41.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] item barrel placed in (46.24, 48.65) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 4)] item rock placed in (44.92, 46.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] item crate placed in (41.8, 56.33) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] item crate placed in (41.29, 50.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] item barrel placed in (48.88, 54.81) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] item barrel placed in (46.98, 53.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] item barrel placed in (48.01, 56.0) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 5)] item rock placed in (44.38, 56.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] item crate placed in (44.58, 60.76) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] item crate placed in (42.47, 65.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] item barrel placed in (48.97, 67.66) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] item barrel placed in (45.75, 68.96) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] item barrel placed in (44.57, 65.57) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 6)] item rock placed in (46.03, 66.07) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] item crate placed in (45.02, 73.54) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] item crate placed in (46.72, 78.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] item barrel placed in (43.74, 76.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] item barrel placed in (40.02, 77.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] item barrel placed in (41.77, 73.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 7)] item rock placed in (43.22, 78.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] item crate placed in (44.7, 80.48) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] item crate placed in (42.81, 83.01) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] item barrel placed in (40.74, 88.57) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] item barrel placed in (43.78, 81.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] item barrel placed in (46.97, 85.1) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 8)] item rock placed in (40.04, 86.29) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] item crate placed in (46.32, 94.04) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] item crate placed in (44.1, 93.31) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] item barrel placed in (46.83, 91.97) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] item barrel placed in (43.65, 96.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] item barrel placed in (44.81, 97.06) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (4, 9)] item rock placed in (46.43, 96.53) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] item crate placed in (55.76, 7.46) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] item crate placed in (58.33, 8.03) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] item barrel placed in (50.84, 7.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] item barrel placed in (52.89, 3.28) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] item barrel placed in (57.01, 0.39) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 0)] item rock placed in (54.36, 3.81) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] item crate placed in (54.56, 13.06) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] item crate placed in (54.75, 14.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] item barrel placed in (58.64, 17.91) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] item barrel placed in (52.76, 17.16) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] item barrel placed in (56.01, 18.52) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 1)] item rock placed in (57.71, 15.92) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] item crate placed in (53.53, 21.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] item crate placed in (51.71, 25.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] item barrel placed in (58.45, 25.82) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] item barrel placed in (58.99, 20.0) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] item barrel placed in (50.96, 22.65) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 2)] item rock placed in (52.11, 20.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] item crate placed in (54.3, 37.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] item crate placed in (55.89, 32.17) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] item barrel placed in (51.84, 34.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] item barrel placed in (56.54, 35.72) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] item barrel placed in (50.27, 32.45) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 3)] item rock placed in (52.26, 37.52) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] item crate placed in (53.89, 42.16) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] item crate placed in (51.26, 46.47) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] item barrel placed in (54.46, 48.85) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] item barrel placed in (53.03, 45.66) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] item barrel placed in (55.73, 48.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 4)] item rock placed in (54.25, 40.19) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] item crate placed in (52.38, 52.04) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] item crate placed in (50.27, 52.35) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] item barrel placed in (51.45, 56.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] item barrel placed in (58.31, 50.03) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] item barrel placed in (53.31, 54.08) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 5)] item rock placed in (55.77, 58.64) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] item crate placed in (57.55, 63.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] item crate placed in (52.75, 68.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] item barrel placed in (52.78, 67.62) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] item barrel placed in (54.79, 60.97) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] item barrel placed in (50.38, 64.57) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 6)] item rock placed in (53.13, 62.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] item crate placed in (57.32, 70.18) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] item crate placed in (55.84, 77.33) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] item barrel placed in (54.8, 75.08) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] item barrel placed in (57.86, 78.85) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] item barrel placed in (54.69, 78.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 7)] item rock placed in (56.92, 73.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] item crate placed in (50.47, 84.0) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] item crate placed in (52.85, 85.1) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] item barrel placed in (52.77, 82.29) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] item barrel placed in (52.28, 88.84) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] item barrel placed in (57.92, 87.21) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 8)] item rock placed in (53.91, 81.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] item crate placed in (56.3, 97.25) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] item crate placed in (55.08, 94.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] item barrel placed in (58.13, 99.0) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] item barrel placed in (53.48, 96.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] item barrel placed in (52.87, 94.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (5, 9)] item rock placed in (51.49, 92.0) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] item crate placed in (61.04, 7.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] item crate placed in (64.21, 4.07) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] item barrel placed in (68.27, 5.95) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] item barrel placed in (67.7, 7.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] item barrel placed in (61.71, 5.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 0)] item rock placed in (67.48, 0.8) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] item crate placed in (63.38, 12.25) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] item crate placed in (60.83, 10.72) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] item barrel placed in (64.13, 17.67) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] item barrel placed in (65.81, 18.97) (retry 2/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] item barrel placed in (68.91, 10.94) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 1)] item rock placed in (61.08, 16.23) (retry 2/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] item crate placed in (62.47, 26.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] item crate placed in (62.79, 22.42) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] item barrel placed in (64.06, 24.39) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] item barrel placed in (64.9, 22.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] item barrel placed in (67.85, 20.4) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 2)] item rock placed in (65.45, 26.48) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] item crate placed in (63.51, 38.58) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] item crate placed in (68.32, 37.34) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] item barrel placed in (60.35, 37.5) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] item barrel placed in (60.8, 32.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] item barrel placed in (68.67, 30.45) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 3)] item rock placed in (62.91, 30.01) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] item crate placed in (66.08, 45.28) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] item crate placed in (60.27, 47.91) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] item barrel placed in (65.21, 40.33) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] item barrel placed in (64.53, 41.34) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] item barrel placed in (63.14, 48.0) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 4)] item rock placed in (65.35, 43.07) (retry 2/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] item crate placed in (63.33, 56.16) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] item crate placed in (62.93, 51.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] item barrel placed in (68.37, 52.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] item barrel placed in (60.62, 51.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] item barrel placed in (67.37, 56.47) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 5)] item rock placed in (65.67, 58.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] item crate placed in (63.17, 66.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] item crate placed in (66.2, 62.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] item barrel placed in (60.09, 62.18) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] item barrel placed in (61.44, 61.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] item barrel placed in (60.82, 65.88) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 6)] item rock placed in (63.29, 61.4) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] item crate placed in (65.52, 71.25) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] item crate placed in (66.89, 75.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] item barrel placed in (64.11, 70.22) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] item barrel placed in (65.23, 70.05) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] item barrel placed in (62.03, 76.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 7)] item rock placed in (67.26, 76.96) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] item crate placed in (61.97, 82.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] item crate placed in (60.12, 88.14) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] item barrel placed in (66.26, 88.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] item barrel placed in (68.85, 86.51) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] item barrel placed in (64.94, 87.84) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 8)] item rock placed in (63.88, 86.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] item crate placed in (63.68, 90.5) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] item crate placed in (67.34, 98.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] item barrel placed in (65.76, 90.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] item barrel placed in (60.84, 97.9) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] item barrel placed in (64.38, 98.5) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (6, 9)] item rock placed in (65.12, 92.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] item crate placed in (72.27, 2.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] item crate placed in (77.44, 3.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] item barrel placed in (72.89, 6.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] item barrel placed in (78.94, 2.11) (retry 2/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] item barrel placed in (74.51, 3.58) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 0)] item rock placed in (77.97, 6.37) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] item crate placed in (70.2, 18.45) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] item crate placed in (70.05, 15.77) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] item barrel placed in (75.78, 13.54) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] item barrel placed in (73.88, 14.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] item barrel placed in (72.22, 15.19) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 1)] item rock placed in (74.77, 18.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] item crate placed in (74.75, 27.13) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] item crate placed in (77.59, 28.82) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] item barrel placed in (70.42, 23.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] item barrel placed in (75.32, 26.02) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] item barrel placed in (74.73, 21.66) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 2)] item rock placed in (77.26, 25.13) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] item crate placed in (78.38, 30.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] item crate placed in (76.49, 30.13) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] item barrel placed in (76.08, 35.85) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] item barrel placed in (70.0, 30.68) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] item barrel placed in (73.66, 37.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 3)] item rock placed in (71.8, 31.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] item crate placed in (73.81, 44.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] item crate placed in (71.16, 45.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] item barrel placed in (76.13, 43.93) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] item barrel placed in (76.42, 41.96) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] item barrel placed in (71.43, 43.93) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 4)] item rock placed in (72.1, 41.83) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] item crate placed in (75.53, 53.75) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] item crate placed in (70.23, 51.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] item barrel placed in (73.33, 58.33) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] item barrel placed in (77.06, 53.39) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] item barrel placed in (72.57, 56.02) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 5)] item rock placed in (76.25, 52.17) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] item crate placed in (70.52, 67.25) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] item crate placed in (73.03, 64.81) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] item barrel placed in (78.38, 64.42) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] item barrel placed in (74.03, 61.22) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] item barrel placed in (74.84, 64.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 6)] item rock placed in (72.19, 66.96) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] item crate placed in (70.44, 75.35) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] item crate placed in (72.45, 77.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] item barrel placed in (75.59, 77.39) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] item barrel placed in (77.0, 73.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] item barrel placed in (75.47, 70.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 7)] item rock placed in (70.75, 70.01) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] item crate placed in (72.12, 81.13) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] item crate placed in (77.72, 87.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] item barrel placed in (73.1, 87.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] item barrel placed in (77.8, 82.14) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] item barrel placed in (70.27, 86.49) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 8)] item rock placed in (75.07, 81.43) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] item crate placed in (70.25, 98.83) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] item crate placed in (77.32, 90.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] item barrel placed in (70.42, 94.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] item barrel placed in (70.79, 95.74) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] item barrel placed in (72.77, 94.93) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (7, 9)] item rock placed in (74.78, 95.06) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] item crate placed in (83.2, 0.97) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] item crate placed in (81.65, 2.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] item barrel placed in (86.57, 0.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] item barrel placed in (85.42, 6.99) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] item barrel placed in (83.23, 2.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 0)] item rock placed in (81.78, 5.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] item crate placed in (82.67, 15.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] item crate placed in (88.2, 16.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] item barrel placed in (87.68, 15.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] item barrel placed in (88.03, 18.78) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] item barrel placed in (86.61, 12.95) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 1)] item rock placed in (84.16, 11.06) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] item crate placed in (81.89, 26.56) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] item crate placed in (83.19, 25.55) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] item barrel placed in (80.34, 24.55) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] item barrel placed in (86.0, 20.66) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] item barrel placed in (86.23, 22.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 2)] item rock placed in (86.01, 25.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] item crate placed in (85.82, 34.47) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] item crate placed in (84.54, 30.24) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] item barrel placed in (80.54, 38.91) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] item barrel placed in (87.99, 35.58) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] item barrel placed in (84.74, 34.68) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 3)] item rock placed in (87.85, 32.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] item crate placed in (85.6, 48.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] item crate placed in (81.71, 43.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] item barrel placed in (83.7, 41.37) (retry 1/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] item barrel placed in (83.61, 42.79) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] item barrel placed in (83.4, 46.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 4)] item rock placed in (80.37, 41.53) (retry 3/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] item crate placed in (82.6, 53.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] item crate placed in (86.88, 51.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] item barrel placed in (82.58, 54.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] item barrel placed in (87.88, 55.07) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] item barrel placed in (82.61, 52.34) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 5)] item rock placed in (87.65, 56.47) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] item crate placed in (88.35, 65.63) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] item crate placed in (82.9, 63.49) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] item barrel placed in (88.65, 67.13) (retry 0/100) 
+[INFO] 2025-09-04 10:52:56 - [Region (8, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 6)] item barrel placed in (85.26, 68.21) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 6)] item barrel placed in (82.75, 64.85) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 6)] item rock placed in (80.36, 60.31) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] item crate placed in (86.77, 73.2) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] item crate placed in (85.28, 78.6) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] item barrel placed in (82.82, 75.03) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] item barrel placed in (84.86, 72.49) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] item barrel placed in (83.19, 72.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 7)] item rock placed in (83.79, 76.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] item crate placed in (82.56, 87.89) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] item crate placed in (82.44, 80.8) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] item barrel placed in (88.8, 82.81) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] item barrel placed in (87.95, 85.44) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] item barrel placed in (88.91, 84.4) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 8)] item rock placed in (80.11, 88.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] item crate placed in (86.0, 98.23) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] item crate placed in (87.01, 91.7) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] item barrel placed in (83.54, 95.25) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] item barrel placed in (83.79, 91.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] item barrel placed in (84.95, 90.46) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (8, 9)] item rock placed in (86.51, 96.39) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] item crate placed in (94.7, 4.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] item crate placed in (98.16, 1.87) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] item barrel placed in (95.42, 7.37) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] item barrel placed in (93.43, 3.41) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] item barrel placed in (98.25, 5.61) (retry 2/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 0)] item rock placed in (97.2, 0.59) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] item crate placed in (91.52, 17.16) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] item crate placed in (96.14, 18.46) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] item barrel placed in (93.59, 12.8) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] item barrel placed in (90.57, 12.36) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] item barrel placed in (97.63, 17.18) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 1)] item rock placed in (95.37, 10.74) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] item crate placed in (91.6, 22.51) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] item crate placed in (95.6, 26.82) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] item barrel placed in (92.59, 26.65) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] item barrel placed in (95.64, 21.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] item barrel placed in (97.2, 27.55) (retry 4/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 2)] item rock placed in (90.08, 27.71) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] item crate placed in (96.32, 35.67) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] item crate placed in (97.69, 32.49) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] item barrel placed in (95.15, 34.79) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] item barrel placed in (94.84, 30.83) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] item barrel placed in (95.89, 37.38) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 3)] item rock placed in (97.47, 37.03) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] item crate placed in (97.55, 46.34) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] item crate placed in (92.6, 46.21) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] item barrel placed in (90.34, 46.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] item barrel placed in (94.98, 48.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] item barrel placed in (95.82, 41.27) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 4)] item rock placed in (97.14, 42.08) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] item crate placed in (97.44, 52.72) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] item crate placed in (94.91, 56.92) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] item barrel placed in (95.21, 50.86) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] item barrel placed in (98.19, 56.93) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] item barrel placed in (96.32, 58.4) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 5)] item rock placed in (90.76, 57.4) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] item crate placed in (97.34, 62.3) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] item crate placed in (96.98, 66.34) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] item barrel placed in (93.93, 66.83) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] item barrel placed in (95.48, 66.1) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] item barrel placed in (90.6, 60.12) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 6)] item rock placed in (93.95, 61.85) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] item crate placed in (95.91, 70.6) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] item crate placed in (90.89, 72.76) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] item barrel placed in (96.66, 75.61) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] item barrel placed in (93.79, 71.45) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] item barrel placed in (91.64, 74.62) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 7)] item rock placed in (96.05, 77.27) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] item crate placed in (97.01, 86.33) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] item crate placed in (95.87, 82.89) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] item barrel placed in (90.6, 87.91) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] item barrel placed in (97.08, 88.67) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] item barrel placed in (90.56, 85.37) (retry 1/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 8)] item rock placed in (97.68, 82.15) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] item crate placed in (94.34, 92.75) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] new item crate was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] item crate placed in (94.39, 94.75) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] item barrel placed in (96.18, 92.12) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] item barrel placed in (90.81, 94.98) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] new item barrel was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] item barrel placed in (97.5, 90.35) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] new item rock was added
+[INFO] 2025-09-04 10:52:57 - [Region (9, 9)] item rock placed in (95.63, 96.32) (retry 0/100) 
+[INFO] 2025-09-04 10:52:57 - World map has been filled with items
+[INFO] 2025-09-04 10:52:57 - World exported to outputs/world.json
+[INFO] 2025-09-04 10:52:57 - World visualization saved to outputs/world.png

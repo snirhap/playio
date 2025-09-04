@@ -1,0 +1,7 @@
+{
+    "items": [
+        { "name": "crate", "size": [1.5, 1], "count_per_cell": 2 },
+        { "name": "barrel", "size": [1.0, 1.0], "count_per_cell": 3 },
+        { "name": "rock", "size": [2.0, 1.2], "count_per_cell": 1 }
+    ]
+}
