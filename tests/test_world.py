@@ -91,6 +91,14 @@ def test_collison(world):
     assert region.place_item(item1) == True
     assert region.place_item(item2) == False
 
+def test_place_cell_filler(world):
+    world.create_map(fill_map=False)
+    region = world.map[0][0]
+    item1 = Item("item1", 10, 10, 0, 0)
+    assert region.place_item(item1) == True
+    fig = world.visualize_world()
+    world.save_visualization(fig, 'test.png')
+
 def test_items_overload():
     config = {
         "items": [

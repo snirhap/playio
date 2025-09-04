@@ -106,7 +106,7 @@ class World:
         logger.info(f"World exported to {c.OUTPUT_JSON}")
         return result
     
-    def visualize_world(self, filename: str = c.DEFAULT_VISUAL_FILE):
+    def visualize_world(self):
         fig, ax = plt.subplots(figsize=(12, 10))
 
         ax.set_xlim(0, c.WORLD_WIDTH)
@@ -141,7 +141,11 @@ class World:
         ax.set_title("World Map Visualization")
         ax.set_aspect("equal")
 
+        return fig
+
+    def save_visualization(self, fig, filename: str = c.DEFAULT_VISUAL_FILE):
         # save as image
         os.makedirs(c.OUTPUT_FOLDER, exist_ok=True)
-        fig.savefig(filename, dpi=300)
-        logger.info(f"World visualization saved to {filename}")
+        fig.savefig(f'{c.OUTPUT_FOLDER}/{filename}', dpi=300)
+        logger.info(f"World visualization saved to {c.OUTPUT_FOLDER}/{filename}")
+        plt.close(fig)

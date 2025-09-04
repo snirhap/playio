@@ -18,7 +18,8 @@ def main():
     world = World(config_content)
     world.create_map()
     world.export_world_to_file()
-    world.visualize_world()
+    fig = world.visualize_world()
+    world.save_visualization(fig)
     
 if __name__ == '__main__':
     main()
