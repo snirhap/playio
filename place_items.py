@@ -1,12 +1,14 @@
 import json
 import argparse
 from models.world import World
-from logger import logger
+from logger import setup_logger
 
 def main():
     parser = argparse.ArgumentParser(description="World Map Filler. Please provide a json config file")
     parser.add_argument("filename", help="Input file name")
     args = parser.parse_args()
+
+    logger = setup_logger()
 
     try:
         with open(args.filename, "r") as config_file:

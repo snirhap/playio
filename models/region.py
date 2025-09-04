@@ -50,7 +50,7 @@ class Region:
                 return False
         return True
 
-    def create_item(self, name, size):
+    def create_item(self, name, size) -> Item:
         # creates a new item in a random coordinates within a region
         item_width = size[c.WIDTH_INDEX]
         item_height = size[c.HEIGHT_INDEX]
@@ -58,10 +58,9 @@ class Region:
         random_y = round(random.uniform(self.min_y, self.max_y - item_height), 2) # do not override region height
         return Item(name, item_width, item_height, random_x, random_y)
 
-    def place_item(self, new_item: Item):
+    def place_item(self, new_item: Item) -> bool:
         # check collision with other items in region before adding a new one
         if self.no_collison(new_item):
             self.items.append(new_item)
-            logger.info(f'[Region ({self.i}, {self.j})] new item {new_item.name} was added')
             return True
         return False

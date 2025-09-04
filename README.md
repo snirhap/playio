@@ -54,7 +54,7 @@ git clone snirhap/playio
 2. Install dependencies
 
 ```
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 3. Run tests
@@ -66,5 +66,5 @@ pytest -v
 4. Run logic
 
 ```
-python place_items.py "config.json" 
+python3 place_items.py "config.json" 
 ```

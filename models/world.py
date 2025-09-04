@@ -12,7 +12,7 @@ class World:
         self.map = None
         self.config = config
 
-    def is_config_valid(self):
+    def is_config_valid(self) -> bool:
         items = self.config.get("items")
 
         if not items or not isinstance(items, list):
@@ -49,7 +49,7 @@ class World:
         logger.info('config is valid')
         return True
 
-    def create_map(self, fill_map: bool = True):
+    def create_map(self, fill_map: bool = True) -> list:
         try:
             if self.is_config_valid():
                 self.map = [
@@ -104,7 +104,6 @@ class World:
         with open(c.OUTPUT_JSON, "w") as f:
             json.dump(result, f, indent=4)
         logger.info(f"World exported to {c.OUTPUT_JSON}")
-        return result
     
     def visualize_world(self):
         fig, ax = plt.subplots(figsize=(12, 10))
@@ -143,9 +142,9 @@ class World:
 
         return fig
 
-    def save_visualization(self, fig, filename: str = c.DEFAULT_VISUAL_FILENAME):
+    def save_visualization(self, fig, output_folder: str = c.OUTPUT_FOLDER, filename: str = c.DEFAULT_VISUAL_FILENAME):
         # save as image
-        os.makedirs(c.OUTPUT_FOLDER, exist_ok=True)
-        fig.savefig(f'{c.OUTPUT_FOLDER}/{filename}', dpi=300)
-        logger.info(f"World visualization saved to {c.OUTPUT_FOLDER}/{filename}")
+        os.makedirs(output_folder, exist_ok=True)
+        fig.savefig(f'{output_folder}/{filename}', dpi=300)
+        logger.info(f"World visualization saved to {output_folder}/{filename}")
         plt.close(fig)
