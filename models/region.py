@@ -20,6 +20,7 @@ class Region:
             "cell_j": self.j,
             "items": [item.to_dict() for item in self.items]
         }
+
     @property
     def min_x(self):
         return self.i * c.CELL_SIZE

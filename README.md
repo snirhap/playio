@@ -7,7 +7,7 @@ Each item has configurable properties such as size and count. The script ensures
 
 ### World & Regions
 
-- The world is defined by ```WORLD_WIDTH```, ```WORLD_HEIGHT```, and ```REGION_SIZE```.
+- The world is defined by ```WORLD_WIDTH```, ```WORLD_HEIGHT```, ```REGION_WIDTH``` and ```REGION_HEIGHT```.
 
 - Each region can hold items with spatial constraints.
 

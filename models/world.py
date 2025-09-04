@@ -1,11 +1,11 @@
 import os
+import json
+import random
 import constants as c
+from logger import logger
 from models.region import Region
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
-import random
-import json
-from logger import logger
 
 class World:
     def __init__(self, config: dict):
@@ -33,7 +33,7 @@ class World:
                 raise ValueError(f"invalid item size for {item_type["name"]}")
             
             # size can potentially fit each region
-            if any(val > c.REGION_SIZE for val in item_size):
+            if any(val > c.REGION_WIDTH or val > c.REGION_HEIGHT for val in item_size):
                 raise ValueError(f"item size exceeds region size for item {item_type["name"]}")
 
             # count_per_cell is an integer
@@ -53,7 +53,7 @@ class World:
         try:
             if self.is_config_valid():
                 self.map = [
-                    [Region(i, j) for j in range(c.WORLD_WIDTH // c.REGION_SIZE)] for i in range(c.WORLD_HEIGHT // c.REGION_SIZE)
+                    [Region(i, j) for j in range(c.WORLD_HEIGHT // c.REGION_HEIGHT)] for i in range(c.WORLD_WIDTH // c.REGION_WIDTH)
                 ]
                 logger.info('World map has been created')
         except Exception as err:
@@ -72,8 +72,8 @@ class World:
 
     def fill_map(self):
         # iterate thru each region
-        for i in range(c.WORLD_HEIGHT // c.REGION_SIZE):
-            for j in range(c.WORLD_WIDTH // c.REGION_SIZE):
+        for i in range(c.WORLD_WIDTH // c.REGION_WIDTH):
+            for j in range(c.WORLD_HEIGHT // c.REGION_HEIGHT):
                 region = self.map[i][j]
                 # iterate thru each item type in config
                 for item_type in self.config["items"]:
@@ -92,8 +92,8 @@ class World:
     
     def convert_world_to_dict(self) -> dict:
         result = dict()
-        for i in range(c.WORLD_HEIGHT // c.REGION_SIZE):
-            for j in range(c.WORLD_WIDTH // c.REGION_SIZE):
+        for i in range(c.WORLD_WIDTH // c.REGION_WIDTH):
+            for j in range(c.WORLD_HEIGHT // c.REGION_HEIGHT):
                 result[f'({i},{j})'] = self.map[i][j].to_dict()
         return result
 
@@ -112,16 +112,16 @@ class World:
         ax.set_xlim(0, c.WORLD_WIDTH)
         ax.set_ylim(0, c.WORLD_HEIGHT)
 
-        for x in range(0, c.WORLD_WIDTH + 1, c.REGION_SIZE):
+        for x in range(0, c.WORLD_WIDTH + 1, c.REGION_WIDTH):
             ax.axvline(x, color="gray", linewidth=0.5)
 
-        for y in range(0, c.WORLD_HEIGHT + 1, c.REGION_SIZE):
+        for y in range(0, c.WORLD_HEIGHT + 1, c.REGION_HEIGHT):
             ax.axhline(y, color="gray", linewidth=0.5)
         
         # draw each item in self.map
         items_colors = dict()
-        for i in range(c.WORLD_HEIGHT // c.REGION_SIZE):
-            for j in range(c.WORLD_WIDTH // c.REGION_SIZE):
+        for i in range(c.WORLD_WIDTH // c.REGION_WIDTH):
+            for j in range(c.WORLD_HEIGHT // c.REGION_HEIGHT):
                 for item in self.map[i][j].items:
                     if not items_colors.get(item.name):
                         items_colors[item.name] = (random.random(), random.random(), random.random())
